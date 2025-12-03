@@ -3,8 +3,7 @@ In this chapter I will guide you step by step through the process about how to c
 If you have any questions you are welcome to join my [discord](https://discord.gg/bE7zahUVbt).
 
 ## YouTube Tutorial
-The video includes and visualizes every step mentioned below
-https://www.youtube.com/watch?v=6LAJoSPkuG8
+The [video](https://www.youtube.com/watch?v=6LAJoSPkuG8) includes and visualizes every step mentioned below
 
 ## Config File Configuration
 *In this step we configure which blocks are considered part of the multiblock. If you are going to use only the blocks that are used in the original furnace, you can skip to 2.*
