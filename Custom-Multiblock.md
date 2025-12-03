@@ -1,4 +1,3 @@
-# Custom Multiblock
 In this wiki I will guide you step by step through the progress about how to create your own multiblock design.
 
 ## YouTube Tutorial
