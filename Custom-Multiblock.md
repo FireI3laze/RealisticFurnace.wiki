@@ -28,8 +28,6 @@ In chat all trapdoors and their position relative to the controller are listed. 
 ```/realistic_furnace registerTrapdoor <x> <y> <z>```
 X, Y and Z are not the world coordinates but the coordinates relative to the controller, so those listed in chat
 
-<img width="2560" height="1417" alt="Bild_2025-12-03_081525842" src="https://github.com/user-attachments/assets/33b2ff9c-ee5f-4ab2-babe-4a6b0192e3b2" />
-
 *Hint: You can use a different type of trapdoor to mark the valve as such*
 I used for the valve a spruce trapdoor, so the command will look like this:
 
