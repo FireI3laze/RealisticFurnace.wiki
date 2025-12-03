@@ -26,9 +26,9 @@ Example commands:
 `/realistic_furnace fuel add false 150 0.1 800` (default parameter for sticks)
 
 ## Add Fuel (config)
-the fuels have their own config you can find by following:
-`~/config/realistic_furnace/fuels.json`
-The only advantage you have by adding fuels there is that you can add tags (item groups) too. You can already find an example for *planks in the .json:
+the fuels have their own config you can find by following `~/config/realistic_furnace/fuels.json`.
+The only advantage you have by adding fuels there is that you can add tags (item groups) there too. You can already find an example for *planks in the .json:
+
 `
 {
     "item": "#minecraft:planks",
@@ -38,3 +38,15 @@ The only advantage you have by adding fuels there is that you can add tags (item
     "nbt": ""
   }
 `
+
+## Remove Fuel (custom)
+To remove a custom fuel all you need is the items id to run the following command:
+
+`/realistic_furnace fuel remove minecraft:lava_bucket`
+
+_Note: You can see the items id by pressing F3 + H and then hover over the item_
+
+But this command has a little downside. If you have multiple nbt entries for a single item and then want to remove only one of these, you'll end up removing all fuel entries with this command since they share the same item id. To avoid that you can navigate to the fuels.json manually (`~/config/realistic_furnace/fuels.json`) and remove the desired entry by hand.
+
+## Edit/Remove Fuel (default)
+To edit or remove a default fuel 
