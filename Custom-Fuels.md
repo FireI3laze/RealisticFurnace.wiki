@@ -1,4 +1,4 @@
-## Fuel Parameter
+> ## Fuel Parameter
 Fuel has 3 required and 1 optional parameter. When adding a new fuel, you'll have to set at least the 2 required parameter.
 ### Required
 - nbt
@@ -17,8 +17,11 @@ while _max heat_ is already determined dynamically based on your _heat strength_
 
 ## Add Fuel (command)
 Your most common way to add fuel is via command. You simply have to hold the item/fuel in your hand and type the following command:
+
 `/realistic_furnace fuel add [considerNbt] [burnDuration] [heatStrength] ([maxHeat])`
+
 Example commands:
+
 `/realistic_furnace fuel add false 1600 0.9` (default parameter for coal)
 `/realistic_furnace fuel add false 150 0.1 800` (default parameter for sticks)
 
