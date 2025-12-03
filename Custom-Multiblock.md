@@ -1,5 +1,7 @@
 In this chapter I will guide you step by step through the process about how to create your own multiblock design.
 
+If you have any questions you are welcome to join my [discord](https://discord.gg/bE7zahUVbt).
+
 ## YouTube Tutorial
 The video includes and visualizes every step mentioned below except the Modpack Creator Info
 https://www.youtube.com/watch?v=6LAJoSPkuG8
