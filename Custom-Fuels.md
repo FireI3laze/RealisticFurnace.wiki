@@ -1,3 +1,5 @@
+In this chapter I will guide you step by step through the progress about how to add custom fuels (including modded items).
+
 ## Fuel Parameter
 Fuel has 3 required and 1 optional parameter. When adding a new fuel, you'll have to set at least the 2 required parameter.
 ### Required
